@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Páginas que vendem · Demos e pacotes</title>
+<meta name="description" content="Páginas de vendas, landing pages com painel e sites para negócios locais. Veja as demonstrações e os pacotes.">
+<meta name="theme-color" content="#14161c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#f6f5f2;--surface:#fff;--fg:#14161c;--muted:#5d626d;--line:#e3e2dd;--brand:#4b3df5;--brand-fg:#fff;--accent:#ffcf3d;--soft:#ecebff;--wa:#1f9d55;
+--display:"Bricolage Grotesque",system-ui,sans-serif;--body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1014;--surface:#181a20;--fg:#eceef3;--muted:#a3a8b4;--line:#2a2d35;--brand:#7b70ff;--soft:#22213a;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55}
+a{color:inherit}
+[hidden]{display:none!important}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px}
+.logo{font-family:var(--display);font-weight:800;font-size:20px;display:flex;align-items:center;gap:8px;text-decoration:none}
+.logo span{width:32px;height:32px;border-radius:9px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:16px}
+nav a{font-weight:600;font-size:14px;color:var(--muted);text-decoration:none;margin-left:16px}
+@media (max-width:700px){nav{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);background:var(--surface);color:var(--fg);font:inherit;font-weight:700;border-radius:12px;padding:12px 18px;text-decoration:none;cursor:pointer}
+.btn.main{background:var(--brand);border-color:var(--brand);color:var(--brand-fg)}
+.btn.wa{background:var(--wa);border-color:var(--wa);color:#fff}
+.hero{padding-block:40px 48px}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.5px;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(38px,6.4vw,68px);margin:0 0 16px;max-width:880px}
+h1 mark{background:var(--accent);color:#14161c;padding:0 .12em;border-radius:.15em}
+.lead{font-size:19px;color:var(--muted);max-width:640px;margin:0 0 24px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+section{padding-block:48px}
+section.alt{background:var(--surface);border-block:1px solid var(--line)}
+h2{font-size:clamp(30px,4.4vw,44px);margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 26px;max-width:640px}
+.demos{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.demo{background:var(--bg);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:transform .15s}
+.demo:hover{transform:translateY(-3px)}
+@media (prefers-reduced-motion:reduce){.demo{transition:none}.demo:hover{transform:none}}
+.shot{aspect-ratio:16/9;display:grid;place-items:center;font-size:64px;position:relative}
+.shot small{position:absolute;left:12px;top:12px;font-size:11.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;background:rgba(255,255,255,.92);color:#14161c;border-radius:999px;padding:4px 10px}
+.demo .body{padding:16px 18px 18px;display:grid;gap:6px;flex:1}
+.demo h3{font-size:21px;margin:0}
+.demo p{margin:0;color:var(--muted);font-size:14.5px}
+.demo .go{margin-top:6px;font-weight:700;color:var(--brand);font-size:14.5px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;counter-reset:s}
+.steps div{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px}
+.steps div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;margin-bottom:10px}
+.steps b{display:block;font-size:17px;margin-bottom:4px}
+.steps p{margin:0;color:var(--muted);font-size:14.5px}
+.tblw{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:var(--bg)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{padding:13px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted)}
+td.p{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
+.plan{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px;display:grid;gap:8px;align-content:start}
+section.alt .plan{background:var(--bg)}
+.plan.feat{border:2px solid var(--brand)}
+.plan h3{font-size:22px;margin:0}
+.plan .price{font-family:var(--display);font-size:38px;font-weight:800;line-height:1}
+.plan .price small{font-size:15px;font-family:var(--body);font-weight:600;color:var(--muted)}
+.plan ul{margin:6px 0 0;padding-left:18px;color:var(--muted);font-size:14.5px}
+.pill{justify-self:start;font-size:12px;font-weight:800;background:var(--accent);color:#14161c;border-radius:999px;padding:3px 10px}
+.note{font-size:13.5px;color:var(--muted)}
+form{display:grid;gap:12px;max-width:640px}
+label{font-size:13.5px;font-weight:700;display:grid;gap:5px}
+input,select,textarea{font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:11px 13px;width:100%}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:560px){.g2{grid-template-columns:1fr}}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+section.alt details{background:var(--bg)}
+summary{font-weight:700;cursor:pointer}
+details p{margin:8px 0 0;color:var(--muted)}
+footer{padding-block:28px 40px;text-align:center;color:var(--muted);font-size:13.5px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#"><span aria-hidden="true">↗</span>Páginas que vendem</a>
+  <nav><a href="#demos">Demos</a><a href="#pacotes">Pacotes</a><a href="#briefing">Orçamento</a></nav>
+</div></header>
+
+<section class="hero" style="padding-top:20px"><div class="wrap">
+  <h1>Seu negócio vendendo pela internet em <mark>poucos dias</mark></h1>
+  <p class="lead">Criamos páginas de vendas, landing pages com painel de contatos e sites com agendamento no WhatsApp. Abra as demonstrações abaixo e teste como se fosse seu cliente.</p>
+  <div class="cta"><a class="btn main" href="#demos">Ver demonstrações</a><a class="btn" href="#briefing">Pedir orçamento</a></div>
+</div></section>
+
+<section class="alt" id="demos"><div class="wrap">
+  <h2>Demonstrações</h2>
+  <p class="sub">Todas as marcas são fictícias. Em cada uma, toque em “Abrir painel do dono” para ver o que o seu cliente controla sozinho.</p>
+  <div class="demos">
+    <a class="demo" href="https://ndnexoradigitalnd-hub.github.io/demo-pagina-de-vendas/"><div class="shot" style="background:linear-gradient(135deg,#e7b98a,#b4541e)"><small>Página de vendas</small>👩‍🍳</div><div class="body"><h3>Curso de pão caseiro</h3><p>Página longa para infoproduto: vídeo, módulos, bônus, depoimentos, oferta, garantia e contador.</p><span class="go">Abrir demo →</span></div></a>
+    <a class="demo" href="https://ndnexoradigitalnd-hub.github.io/demo-landing-captura/"><div class="shot" style="background:linear-gradient(135deg,#3b8a5e,#17251c)"><small>Landing + painel</small>🥗</div><div class="body"><h3>Guia de marmitas</h3><p>Captura nome, e-mail e WhatsApp com aceite LGPD. O painel avisa no celular, organiza por etapas e chama no WhatsApp.</p><span class="go">Abrir demo →</span></div></a>
+    <a class="demo" href="https://ndnexoradigitalnd-hub.github.io/demo-cardapio-restaurante/"><div class="shot" style="background:linear-gradient(135deg,#e5a222,#1f4a35)"><small>Cardápio digital</small>🍔</div><div class="body"><h3>Lanchonete Brasa 21</h3><p>Cardápio com sacola e pedido pronto no WhatsApp. Painel para cadastrar produto, foto, promoção e esgotado.</p><span class="go">Abrir demo →</span></div></a>
+    <a class="demo" href="https://ndnexoradigitalnd-hub.github.io/demo-clinica-odonto/"><div class="shot" style="background:linear-gradient(135deg,#7fd1c7,#0f6e66)"><small>Clínica</small>🦷</div><div class="body"><h3>Clínica odontológica</h3><p>Tratamentos, equipe e agendamento por dia e horário. O painel mostra os pedidos e confirma pelo WhatsApp.</p><span class="go">Abrir demo →</span></div></a>
+    <a class="demo" href="https://ndnexoradigitalnd-hub.github.io/demo-barbearia/"><div class="shot" style="background:linear-gradient(135deg,#c8913a,#1d1a17)"><small>Barbearia</small>💈</div><div class="body"><h3>Barbearia Navalha 77</h3><p>Escolha de serviço, barbeiro e horário. Plano mensal e promoções editáveis no painel.</p><span class="go">Abrir demo →</span></div></a>
+    <a class="demo" href="https://ndnexoradigitalnd-hub.github.io/demo-pet-shop/"><div class="shot" style="background:linear-gradient(135deg,#ffb37a,#e0662f)"><small>Pet shop</small>🐶</div><div class="body"><h3>Pet shop Patinhas & Cia</h3><p>Banho e tosa com agendamento, nome e raça do pet, leva e traz e pacotes.</p><span class="go">Abrir demo →</span></div></a>
+    <a class="demo" href="https://ndnexoradigitalnd-hub.github.io/demo-academia/"><div class="shot" style="background:linear-gradient(135deg,#a3e635,#16181d)"><small>Academia</small>🏋️</div><div class="body"><h3>Academia Pulso Fit</h3><p>Planos, professores e aula experimental grátis agendada pelo WhatsApp.</p><span class="go">Abrir demo →</span></div></a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Como funciona</h2>
+  <p class="sub">Do primeiro contato ao site no ar.</p>
+  <div class="steps">
+    <div><b>Conversa rápida</b><p>Você responde o formulário abaixo ou chama no WhatsApp. Entendemos o seu negócio.</p></div>
+    <div><b>Proposta</b><p>Enviamos o pacote indicado, com prazo e valor fechados.</p></div>
+    <div><b>Criação</b><p>Montamos a página com sua marca, fotos e textos. Você acompanha e pede ajustes.</p></div>
+    <div><b>No ar</b><p>Publicamos no seu domínio, com tudo no seu nome, e ensinamos a usar o painel.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="pacotes"><div class="wrap">
+  <h2>Pacotes</h2>
+  <p class="sub">Preços de lançamento. Pagamento via Pix ou cartão.</p>
+
+  <h3 style="font-size:24px;margin:26px 0 12px">Página de vendas</h3>
+  <div class="tblw"><table>
+    <tr><th>Pacote</th><th>Simples</th><th>Boa</th><th>Premium</th></tr>
+    <tr><td>Só a página</td><td class="p">R$ 497</td><td class="p">R$ 997</td><td class="p">R$ 1.797</td></tr>
+    <tr><td>Página + Business Manager do Facebook</td><td class="p">R$ 797</td><td class="p">R$ 1.297</td><td class="p">R$ 2.097</td></tr>
+    <tr><td>Página + Business Manager + Instagram</td><td class="p">R$ 1.197</td><td class="p">R$ 1.697</td><td class="p">R$ 2.497</td></tr>
+    <tr><td>O que muda</td><td>Modelo adaptado, até 6 seções, texto seu, 1 revisão</td><td>Design sob medida, texto nosso, até 10 seções, pixel, 2 revisões</td><td>Tudo da Boa + animações, página de obrigado, teste A/B, 3 revisões e 30 dias de suporte</td></tr>
+  </table></div>
+  <p class="note">Página extra no mesmo projeto: de R$ 297 a R$ 497. Contas do Facebook e Instagram ficam no nome do cliente; nós entramos como parceiros.</p>
+
+  <h3 style="font-size:24px;margin:30px 0 0">Landing page de captura com painel</h3>
+  <div class="plans">
+    <div class="plan"><h3>Essencial</h3><div class="price">R$ 1.297</div><ul><li>Landing com formulário e aceite LGPD</li><li>Página de obrigado e política de privacidade</li><li>Painel no celular com aviso de novo contato</li><li>Tags, etapas do funil, fixar no topo</li><li>Botões de WhatsApp e e-mail com mensagem pronta</li><li>Exportar planilha</li></ul></div>
+    <div class="plan feat"><span class="pill">Mais completo</span><h3>Pro</h3><div class="price">R$ 1.997</div><ul><li>Tudo do Essencial</li><li>Anotações e lembretes por contato</li><li>Origem de cada contato (Instagram, anúncio…)</li><li>Resumo com números do período</li></ul></div>
+    <div class="plan"><h3>Manutenção</h3><div class="price">R$ 99<small>/mês</small></div><ul><li>Hospedagem e banco de dados</li><li>Ajustes de texto e imagem</li><li>Suporte pelo WhatsApp</li></ul><p class="note">Fechando junto com uma página de vendas: 10% de desconto no combo.</p></div>
+  </div>
+
+  <h3 style="font-size:24px;margin:30px 0 0">Site para negócio local</h3>
+  <div class="plans">
+    <div class="plan feat"><span class="pill">Oferta de lançamento</span><h3>Cardápio, clínica, salão, pet shop, academia</h3><div class="price"><s style="font-size:20px;color:var(--muted)">R$ 497</s> R$ 197</div><p class="note" style="margin:0">+ R$ 29/mês de hospedagem, ajustes e suporte</p><ul><li>Site com a sua marca, serviços e preços</li><li>Pedido ou agendamento direto no WhatsApp</li><li>Painel para mudar preço, promoção, foto e horários</li></ul></div>
+  </div>
+</div></section>
+
+<section id="briefing"><div class="wrap">
+  <h2>Pedir orçamento</h2>
+  <p class="sub">Responda em 1 minuto. A mensagem vai pronta para o nosso WhatsApp.</p>
+  <form id="bf">
+    <div class="g2"><label>Seu nome<input id="b1" autocomplete="name"></label><label>Nome do negócio<input id="b2"></label></div>
+    <div class="g2">
+      <label>O que você precisa?<select id="b3"><option>Página de vendas</option><option>Landing page de captura com painel</option><option>Site para negócio local</option><option>Cardápio digital</option><option>Ainda não sei</option></select></label>
+      <label>Segmento<input id="b4" placeholder="Ex.: clínica, curso online, restaurante"></label>
+    </div>
+    <label>O que você vende e para quem?<textarea id="b5" rows="2"></textarea></label>
+    <div class="g2">
+      <label>Já tem Instagram ou site?<input id="b6" placeholder="@seuperfil ou link"></label>
+      <label>Para quando precisa?<select id="b7"><option>O quanto antes</option><option>Neste mês</option><option>Nos próximos 2 meses</option><option>Só pesquisando</option></select></label>
+    </div>
+    <a class="btn wa" id="bsend" href="#" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </form>
+</div></section>
+
+<section class="alt"><div class="wrap" style="max-width:760px">
+  <h2>Dúvidas frequentes</h2>
+  <details><summary>O site fica no meu nome?</summary><p>Sim. Domínio, contas e dados ficam no seu nome. Nós entramos como parceiros para cuidar da parte técnica.</p></details>
+  <details><summary>Quanto tempo leva?</summary><p>Site local e cardápio: de 2 a 5 dias. Landing de captura: até 7 dias. Página de vendas: de 3 a 10 dias, conforme o nível.</p></details>
+  <details><summary>Preciso pagar domínio?</summary><p>Se quiser um endereço próprio (seunegocio.com.br), sim. Custa cerca de R$ 40 por ano no Registro.br e nós configuramos.</p></details>
+  <details><summary>Consigo mudar preços e fotos sozinho?</summary><p>Sim. Todo pacote com painel deixa você mudar preço, promoção, foto, horário e serviços pelo celular.</p></details>
+</div></section>
+
+<footer>Páginas que vendem · Demonstrações com marcas fictícias.</footer>
+
+<script>
+/* Coloque aqui o WhatsApp da empresa, só números com DDI e DDD. Ex.: 5511999999999 */
+const WHATSAPP = "";
+(function(){
+  const $=id=>document.getElementById(id);
+  function upd(){
+    const m=["Olá! Quero um orçamento.","",`Nome: ${$("b1").value||"—"}`,`Negócio: ${$("b2").value||"—"}`,`Preciso de: ${$("b3").value}`,`Segmento: ${$("b4").value||"—"}`,`O que vendo: ${$("b5").value||"—"}`,`Instagram/site: ${$("b6").value||"—"}`,`Prazo: ${$("b7").value}`].join("\n");
+    $("bsend").href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(m)}`;
+  }
+  $("bf").addEventListener("input",upd); upd();
+})();
+</script>
+</body>
+</html>
